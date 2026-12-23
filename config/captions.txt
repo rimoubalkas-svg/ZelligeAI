@@ -1,0 +1,40 @@
+2 .49 .46 .90 horizontal bands of maroon and cream diamonds, ochre and dark blue radial rosettes in repeating rows
+8 .5 .5 1 red and green radial flower medallions connected by a repeating blue, white and yellow star lattice
+17 .49 .56 .87 concentric turquoise, black and ochre stars with white interlacing lines and radial symmetry
+32 .50 .50 .84 rows of ochre and pale blue radial sunbursts with black centers and small green accents
+33 .49 .50 .86 a black center with radiating ochre petals, pale blue corner fans and a symmetrical white star network
+34 .5 .5 .82 interlocking ochre, pale blue and charcoal six-pointed stars in a repeating white grid
+35 .5 .5 .83 a pale blue radial rosette surrounded by four ochre and black starbursts and green accents
+62 .51 .5 .83 mirror-symmetric green and turquoise leaf shapes framed by pointed curves
+64 .45 .5 1 a turquoise central star with concentric red, black and white petals, blue and yellow diamonds in radial symmetry
+89 .49 .5 .97 an orange center with radiating turquoise points, dark blue outlines and a ring of yellow shapes
+95 .38 .48 .9 curved navy and white borders beside small radial red and green star motifs
+125 .38 .26 .7 a repeating floor grid of black, white, ochre and muted blue stars viewed at an angle
+126 .5 .62 .73 symmetrical star rosettes in ochre, dark blue and white separated by vertical green strips
+128 .50 .72 .55 rows of circular blue and ochre starbursts on white with a green horizontal border
+130 .5 .5 1 repeating pointed arches enclosing turquoise, white and black symmetrical star patterns
+133 .45 .56 .76 repeating brown and cream radial medallions on a dark blue floor seen in perspective
+18 .43 .51 .41 black, ochre and faded green radial stars linked by a white polygon lattice
+40 .5 .84 .41 a row of blue, green and ochre radial flowers below repeating upright colored shapes
+129 .49 .45 .47 concentric rings of small blue and ochre rosettes around a turquoise center in radial symmetry
+151 .5 .5 1 a repeating black and white diamond grid with pale blue outlines and ochre accents
+157 .5 .5 1 four radial stars alternating rust and blue, black points on cream with turquoise centers and accents
+158 .5 .44 1 a large dark pointed star with a green center and a ring of rust and cream polygons in radial symmetry
+162 .42 .51 .76 weathered turquoise, yellow and black angular stars with white interlocking outlines in radial symmetry
+175 .50 .5 1 a triangular blue border around an ochre radial medallion above a black and white checkerboard
+181 .51 .59 .46 repeating orange and dark centers surrounded by green and blue polygons and a symmetric white lattice
+113 .44 .52 .41 a radial blue, green and yellow star medallion within a rectangular frame
+217 .5 .66 .57 symmetrical blue and ochre radial rosettes inside a pointed tiled arch
+232 .50 .5 1 horizontal rows of mirrored black and white pointed shapes, a blue band and green and ochre angular tiles
+233 .5 .54 .95 a blue and white radial star inside an ochre ring with dark and green polygon accents
+234 .45 .49 1 a blue and white sunburst inside concentric yellow, green and red rings with rotational symmetry
+236 .55 .5 .8 weathered turquoise radial flowers linked by an angular cream lattice over brown and dark blue fragments
+237 .54 .49 .9 a vertical row of blue and white radial rosettes with ochre rings, green borders and black checks
+239 .27 .60 .54 repeating rows of blue and rust radial stars along a receding wall with green edging
+241 .5 .5 1 a polygonal basin with concentric green, black and white diamond borders and repeating checks
+243 .5 .39 .98 radial stars in blue, green and rust with dark arrow shapes on white seen at an angle
+244 .5 .64 .72 a repeating floor grid of dark stars, cream polygons and blue, ochre and green accents in perspective
+249 .5 .31 .8 a dark center inside concentric green, red and yellow petals with surrounding blue and green radial rosettes
+253 .46 .46 .42 a partly assembled green and white radial star with an ochre center and red points
+114 .21 .44 .41 repeated radial flowers with red and yellow petals on a blue, green and white lattice
+174 .49 .46 .86 a symmetrical horseshoe arch edged with green, ochre and white radial rosettes and dark blue checks

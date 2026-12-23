@@ -1,0 +1,26 @@
+experiment: E1
+adapter_path: models/lora/E1/pytorch_lora_weights.safetensors
+adapter_sha256: bd979cbba5ada62776effa97ecc6340c195ebf912a87e693989c19ba1e8cb7ef
+rank: 4
+alpha: 4
+training_steps: 500
+lora_scale: 1.0
+base_model: stable-diffusion-v1-5/stable-diffusion-v1-5
+base_path: models/sd15
+revision: 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+variant: fp16
+offload: model
+inference:
+  scheduler: PNDMScheduler
+  dtype: float16
+  width: 512
+  height: 512
+  batch_size: 1
+  num_inference_steps: 25
+  guidance_scale: 7.5
+  negative_prompt: text, signature, watermark, logo, blurry, low resolution
+default_seed: 42
+alternative: E3
+justification: Premier du profil équilibré. Bonne correspondance texte-image sur les
+  douze références, diversité et adaptateur compact. Intensité 1 validée sur la série
+  complète. Le profil de généralisation favorise une autre configuration.

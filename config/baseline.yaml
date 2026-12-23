@@ -1,0 +1,19 @@
+model: stable-diffusion-v1-5/stable-diffusion-v1-5
+revision: 451f4fe16113bff5a5d2269ed5ad43b0592e9a14
+scheduler: PNDMScheduler
+dtype: float16
+width: 512
+height: 512
+batch_size: 1
+num_inference_steps: 25
+guidance_scale: 7.5
+lora_scale: 0
+negative_prompt: "text, signature, watermark, logo, blurry, low resolution"
+seeds: [42, 123]
+prompts:
+  - Traditional Moroccan zellige mosaic, blue and white geometric star patterns, symmetrical design.
+  - Emerald green and white Moroccan zellige tiles, intricate geometric ornament.
+  - Multicolored Moroccan zellige mosaic with eight-pointed stars.
+  - Traditional Moroccan courtyard wall decorated with geometric zellige tiles.
+  - Close-up of handmade Moroccan zellige tiles, turquoise and golden geometric patterns.
+  - Moroccan zellige mosaic with complex interlocking geometric shapes and radial symmetry.

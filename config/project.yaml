@@ -1,0 +1,14 @@
+model: stable-diffusion-v1-5/stable-diffusion-v1-5
+resolution: 512
+precision: fp16
+seed: 42
+batch_size: 1
+gradient_checkpointing: true
+train_backend: colab
+experiments:
+  E1: [4, 500]
+  E2: [4, 1000]
+  E3: [8, 500]
+  E4: [8, 1000]
+  E5: [16, 500]
+  E6: [16, 1000]
